@@ -29,7 +29,7 @@ This will install the packages from the requirements.txt for this project.
 '''
 
 
-load_dotenv()
+# load_dotenv()
 key = os.environ.get('FLASK_KEY')
 print(f'key - {key}')
 app = Flask(__name__)
